@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moon photography | William Yang</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body id="top">
+<!-- Codex adapted the interaction assignment into this portfolio, drafting the navigation, descriptions and page markup. -->
+<a class="skip" href="#main">Skip to content</a>
+<header><strong>William Yang</strong>
+<nav aria-label="Portfolio">
+<a aria-current="page" href="index.html">Photos</a>
+<a href="lens.html">Lens test</a>
+<a href="studio.html">Gear</a>
+</nav></header>
+<main id="main">
+<h1>Moon photography</h1>
+<p>Two photos I took at different phases of the Moon. <a href="#clip">Watch the video</a></p>
+<div class="gallery">
+<figure><img id="moon-photo" src="images/moon-detail-1x.jpg" srcset="images/moon-detail-2x.jpg 2x" width="800" height="533" alt="Gray gibbous Moon with a shadow along the left edge and bright crater rays below">
+<figcaption>Gibbous Moon</figcaption></figure>
+<figure><img src="images/moon-full-1x.jpg" srcset="images/moon-full-2x.jpg 2x" width="640" height="640" alt="Bright full Moon surrounded by a pale halo in a black sky">
+<figcaption>Full Moon</figcaption></figure>
+</div>
+<!-- Codex converted my MOV to a silent H.264 video and added a text description. -->
+<section id="clip">
+<h2>Moon in motion</h2>
+<p id="description">Over ten seconds, the Moon moves up and to the right against a black sky. This clip is silent.</p>
+<video width="1920" height="1080" controls playsinline preload="metadata" aria-label="Moon in motion" aria-describedby="description" src="moon.mp4"></video>
+</section>
+</main>
+<footer><span>Photography © William Yang</span><a href="#top">Back to top ↑</a><a href="lens.html">Lens test →</a></footer>
+</body>
+</html>

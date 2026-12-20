@@ -1,0 +1,46 @@
+/* Codex reused my Montserrat font and wrote the responsive gallery and controls. */
+@font-face {
+  font-family: Montserrat;
+  src: url("fonts/montserrat.ttf") format("truetype");
+  font-display: swap;
+}
+body { margin: auto; width: 90%; max-width: 1220px; background: #101114; color: #faf9f5; font: 1rem/1.65 Montserrat, sans-serif; }
+header, nav, footer, .buttons { display: flex; align-items: center; flex-wrap: wrap; gap: 1.2rem; }
+header, footer { justify-content: space-between; padding: 1.6rem 0; }
+header { border-bottom: 1px solid #414247; }
+strong { font-size: 1.25rem; }
+a { text-underline-offset: .35em; }
+a:link { color: #ffca99; }
+a:visited { color: #e0c6f9; }
+nav a:any-link { color: white; text-decoration: none; }
+nav a[aria-current], a:hover { color: #ffbe84; text-decoration: underline; }
+a:active { color: #ffc; }
+:focus-visible { outline: 3px solid #95dfff; outline-offset: 4px; }
+.skip { position: absolute; top: -6rem; background: black; }
+.skip:focus { top: 0; }
+p { font: 1rem/1.7 Montserrat, sans-serif; color: #d2d3d8; }
+h1, h2 { font-family: Georgia, serif; font-weight: normal; line-height: 1.06; margin: 0 0 .55em; }
+h1 { font-size: clamp(2.2rem,5vw,4rem); }
+h2 { font-size: 1.7rem; }
+.layout { display: grid; grid-template-columns: 1.65fr 1fr; gap: 4rem 5%; }
+figure { margin: 0; }
+img { display: block; width: 100%; height: auto; }
+figcaption { margin-top: .7rem; }
+.viewer { overflow: hidden; }
+button { font: inherit; color: white; background: transparent; border: 1px solid #aaa; padding: .6rem 1rem; border-radius: 2rem; }
+button[aria-pressed="true"], button:hover { background: #ffbe84; color: black; }
+#zoom-readout { color: #ffca99; }
+footer { margin-top: 4rem; border-top: 1px solid #414247; }
+main { margin-top: 2.5rem; }
+.gallery, .gear { display:grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; }
+.gallery img { aspect-ratio: 3/2; object-fit: contain; background: black; }
+.gear img { max-height: 52vh; object-fit: contain; background: #090909; margin-bottom: 1rem; }
+#clip { margin: 3rem auto 0; max-width: 840px; }
+video { width: 100%; height: auto; display: block; }
+button { cursor: pointer; }
+figcaption, footer { font-size: .9rem; color: #c2c5ce; }
+@media (max-width: 48rem) {
+  .gallery, .gear, .layout { grid-template-columns: 1fr; gap: 2rem; }
+  header, footer { flex-direction: column; align-items: start; gap: .8rem; }
+  nav, .buttons { gap: .9rem; font-size: .9rem; }
+}

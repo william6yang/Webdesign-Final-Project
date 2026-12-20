@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lens test | William Yang</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body id="top">
+<!-- Codex adapted the interaction assignment into this portfolio, drafting the navigation, descriptions and page markup. -->
+<a class="skip" href="#main">Skip to content</a>
+<header><strong>William Yang</strong>
+<nav aria-label="Portfolio">
+<a href="index.html">Photos</a>
+<a aria-current="page" href="lens.html">Lens test</a>
+<a href="studio.html">Gear</a>
+</nav></header>
+<main id="main">
+<h1>Lens test</h1>
+<div class="layout">
+<figure><div class="viewer"><img id="moon-photo" src="images/moon-detail-1x.jpg" srcset="images/moon-detail-2x.jpg 2x" width="800" height="533" alt="Gray gibbous Moon with a shadow along the left edge and bright crater rays below"></div><figcaption>Simulated framing · Same photograph at three scales</figcaption></figure>
+<section><h2>400 mm lens</h2>
+<p>Try each extender and see how much of the Moon fits in the frame.</p>
+<div class="buttons" role="group" aria-label="Teleconverter magnification">
+<button type="button" data-zoom="1" aria-pressed="true">1×</button>
+<button type="button" data-zoom="1.4" aria-pressed="false">1.4×</button>
+<button type="button" data-zoom="2" aria-pressed="false">2×</button>
+</div>
+<p id="zoom-readout" aria-live="polite">Canon RF400mm alone: 400mm at f/2.8.</p>
+<p>At 2× the Moon looks twice as wide, but the lens lets in only a quarter as much light.</p></section>
+</div>
+</main>
+<footer><span>Photography © William Yang</span><a href="#top">Back to top ↑</a><a href="studio.html">Gear →</a></footer>
+</body>
+</html>
